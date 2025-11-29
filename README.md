@@ -1,29 +1,3 @@
-# template_vue3
+## 项目简介
 
-This template should help get you started developing with Vue 3 in Vite.
-
-## Recommended IDE Setup
-
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin).
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vitejs.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+**RateVue** 是一个基于 Vue 的前端应用，用于构建简洁直观的评分/评价界面。项目以 Vue 组件为核心，配合少量原生 JavaScript，实现灵活的评分逻辑与交互效果，适合用于商品评价、内容打分、用户反馈等场景。你可以在此基础上快速集成到现有项目中，或根据业务需求进行二次开发和自定义样式。
